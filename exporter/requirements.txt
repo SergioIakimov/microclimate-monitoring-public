@@ -1,0 +1,4 @@
+pysnmp==4.4.12
+pyasn1==0.4.8
+prometheus-client==0.20.0
+PyYAML==6.0.2

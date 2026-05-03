@@ -1,0 +1,7 @@
+services:
+  monigear_nvoc:
+    build: .
+    container_name: monigear_nvoc
+    restart: unless-stopped
+    ports:
+      - "9551:9551"
